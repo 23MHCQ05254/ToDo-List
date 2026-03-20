@@ -1,0 +1,35 @@
+node_modules/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+src/CardCreatingFromUser.jsx
+src/Form_with_validation.jsx
+src/SearchData.jsx
+src/Prac.css
+src/CardComponent.jsx
+src/CardComponent.css
+src/CardComponent.css
+
+
